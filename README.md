@@ -34,3 +34,5 @@ Using domain knowledge, the following metrics were calculated to assess supply c
 • The AI Mindset: Moved beyond manual work to building automated "agents" that handle repetitive tasks.
 • AI Validation: Learned that AI models can "hallucinate" code; having fundamental Python and Domain knowledge is essential to audit AI outputs.
 • Supply Chain Domain: Gained deep understanding of B2B supply chain metrics.
+
+datasource : codebasics
